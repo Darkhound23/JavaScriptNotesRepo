@@ -7,6 +7,7 @@ var a = 20;
 var b = 40;
 var sum = a + b;
 console.log("The sum of a and b is: " + sum);
+
 var name1 = "Dhruv";
 console.log("My name is " + name1);
 

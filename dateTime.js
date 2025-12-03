@@ -180,3 +180,4 @@ const dateDiffInDays = (d1 , d2) =>{
 const date1 =new Date("2024-06-01");
 const date2 =new Date("2024-06-15");
 console.log(dateDiffInDays(date1, date2));
+
